@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://cduolgbbceonl"]
+
+[ext_resource type="Texture2D" uid="uid://ksrh4xkhlcny" path="res://images.jpg" id="1_wlcyb"]
+
+[node name="spike" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.00133452, 0.00209497)
+texture = ExtResource("1_wlcyb")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]

@@ -1,0 +1,37 @@
+[gd_scene load_steps=3 format=3 uid="uid://cyfbrx7c0yw8u"]
+
+[ext_resource type="Texture2D" uid="uid://bjhuklsxclg2b" path="res://ChatGPT Image 15 янв. 2026 г., 15_45_01.png" id="1_il3u1"]
+[ext_resource type="Script" uid="uid://hjm3cqb8spej" path="res://button1.gd" id="2_vomi7"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="ChatGptImage15Янв_2026Г_,154501" type="Sprite2D" parent="."]
+position = Vector2(576.00006, 322)
+scale = Vector2(0.74999994, 0.62890625)
+texture = ExtResource("1_il3u1")
+
+[node name="Button" type="Button" parent="."]
+light_mask = 0
+visibility_layer = 0
+offset_left = 208.0
+offset_top = 312.0
+offset_right = 360.0
+offset_bottom = 408.0
+script = ExtResource("2_vomi7")
+
+[node name="Button2" type="Button" parent="."]
+visibility_layer = 0
+offset_left = 800.0
+offset_top = 312.0
+offset_right = 952.0
+offset_bottom = 408.0
+
+[node name="Button3" type="Button" parent="."]
+visibility_layer = 0
+offset_left = 512.0
+offset_top = 312.0
+offset_right = 632.0
+offset_bottom = 368.0
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed1"]
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]

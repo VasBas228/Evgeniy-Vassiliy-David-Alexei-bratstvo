@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3 uid="uid://cwbdwenx5uxoo"]
+
+[ext_resource type="Script" uid="uid://btnk4ftm6w7t4" path="res://spike.gd" id="1_7k7bx"]
+[ext_resource type="Texture2D" uid="uid://tugt8xo80u0v" path="res://������ ��࠭� 2026-01-09 004011.png" id="2_tggh8"]
+
+[node name="spike" type="Area2D"]
+script = ExtResource("1_7k7bx")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+texture = ExtResource("2_tggh8")
+texture_offset = Vector2(100, 100)
+texture_rotation = 6.28319
+polygon = PackedVector2Array(-16, 0, 0, -32, 16, 0)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+polygon = PackedVector2Array(-16, 0, 0, -32, 16, 0)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

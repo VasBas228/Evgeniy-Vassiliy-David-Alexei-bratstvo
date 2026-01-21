@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://c2cdbk2ehc4o3"]
+
+[ext_resource type="Texture2D" uid="uid://3pxk0v3dyem" path="res://ChatGPT Image 15 янв. 2026 г., 15_40_27.png" id="1_wtcfe"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="ChatGptImage15Янв_2026Г_,154027" type="Sprite2D" parent="."]
+position = Vector2(576, 324)
+scale = Vector2(0.75, 0.6328125)
+texture = ExtResource("1_wtcfe")
